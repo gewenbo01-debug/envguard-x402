@@ -1,6 +1,8 @@
 # EnvGuard x402 — Deterministic .env, Client-Bundle Secret & Schema Drift Firewall
 
 [![Glama MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/envguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/envguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-envguard-x402-40514c61/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-envguard-x402-40514c61)
+
 
 Catch `NEXT_PUBLIC_` / `VITE_` / `EXPO_PUBLIC_` browser-bundle secret leaks, hardcoded fallbacks, `Dockerfile ARG/ENV` baked credentials, missing `.gitignore` rules, and `.env` vs `.env.example` schema drift in `< 5ms` with zero API keys and zero payload retention.
 
