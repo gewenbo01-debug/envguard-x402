@@ -14,7 +14,7 @@ const TOOL_LIST = [
   {
     name: "audit_env_bundle",
     description:
-      "Deterministic firewall auditing .env, .env.example, NEXT_PUBLIC_/VITE_ client-bundle leaks, fallback secrets, 'use client' reads, Dockerfile ARG/ENV & .gitignore rules.",
+      "Deterministic firewall auditing dotenv configs, example templates, NEXT_PUBLIC_/VITE_ client-bundle leaks, fallback secrets, 'use client' reads, Dockerfile ARG/ENV & gitignore rules.",
     annotations: {
       title: "Dotenv & Client-Bundle Secret Firewall",
       readOnlyHint: true,
@@ -26,11 +26,11 @@ const TOOL_LIST = [
       type: "object",
       additionalProperties: false,
       properties: {
-        envText: { type: "string", maxLength: 524288, description: "Contents of .env or .env.local" },
-        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of .env.example" },
+        envText: { type: "string", maxLength: 524288, description: "Contents of dotenv or local env config" },
+        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of example env template" },
         sourceText: { type: "string", maxLength: 524288, description: "Client or server source snippet reading env vars" },
         dockerfileText: { type: "string", maxLength: 524288, description: "Optional Dockerfile text" },
-        gitignoreText: { type: "string", maxLength: 524288, description: "Optional .gitignore text" },
+        gitignoreText: { type: "string", maxLength: 524288, description: "Optional gitignore text" },
         sample: { type: "boolean", description: "Return calibrated NEXT_PUBLIC_ secret leak sample" },
       },
     },
@@ -38,7 +38,7 @@ const TOOL_LIST = [
   {
     name: "check_env_drift",
     description:
-      "3-way env schema comparator detecting missing keys across .env, .env.example, and code process.env/import.meta.env references plus unmasked template secrets.",
+      "3-way env schema comparator detecting missing keys across dotenv config, example templates, and code process.env/import.meta.env references plus unmasked template secrets.",
     annotations: {
       title: "3-Way Env Schema Drift Gate",
       readOnlyHint: true,
@@ -50,8 +50,8 @@ const TOOL_LIST = [
       type: "object",
       additionalProperties: false,
       properties: {
-        envText: { type: "string", maxLength: 524288, description: "Contents of .env" },
-        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of .env.example" },
+        envText: { type: "string", maxLength: 524288, description: "Contents of runtime dotenv config" },
+        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of example env template" },
         sourceText: { type: "string", maxLength: 524288, description: "Application code reading env variables" },
         sample: { type: "boolean", description: "Return calibrated env schema drift sample" },
       },
@@ -60,7 +60,7 @@ const TOOL_LIST = [
   {
     name: "harden_env_config",
     description:
-      "Sanitize leaked .env.example values, compile hardened .gitignore rules & emit a zero-dependency Node.js runtime env validator.",
+      "Sanitize leaked example env templates, compile hardened gitignore rules & emit a zero-dependency Node.js runtime env validator.",
     annotations: {
       title: "Deterministic Env Sanitizer & Boot Validator",
       readOnlyHint: true,
@@ -72,10 +72,10 @@ const TOOL_LIST = [
       type: "object",
       additionalProperties: false,
       properties: {
-        envText: { type: "string", maxLength: 524288, description: "Contents of .env" },
-        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of .env.example" },
+        envText: { type: "string", maxLength: 524288, description: "Contents of runtime dotenv config" },
+        exampleEnvText: { type: "string", maxLength: 524288, description: "Contents of example env template" },
         sourceText: { type: "string", maxLength: 524288, description: "Application source snippet" },
-        gitignoreText: { type: "string", maxLength: 524288, description: "Current .gitignore text" },
+        gitignoreText: { type: "string", maxLength: 524288, description: "Current gitignore text" },
         sample: { type: "boolean", description: "Return calibrated hardened env output sample" },
       },
     },
