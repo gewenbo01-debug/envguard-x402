@@ -1,0 +1,31 @@
+{
+  "name": "envguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms .env, NEXT_PUBLIC_/VITE_ Client-Bundle Secret Leak, .gitignore, Dockerfile ARG & Env-Schema Drift Firewall via x402 ($0.002 Base USDC), Streamable HTTP MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "envguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "env-security",
+    "dotenv-scanner",
+    "next-public-leak",
+    "client-bundle-secrets",
+    "env-schema-drift",
+    "secret-scanner",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
