@@ -38,7 +38,7 @@ const TOOL_LIST = [
   {
     name: "check_env_drift",
     description:
-      "3-way env schema comparator detecting missing keys across dotenv config, example templates, and code process.env/import.meta.env references plus unmasked template secrets.",
+      "3-way env schema comparator detecting missing keys across dotenv config, example templates, and code runtime env references plus unmasked template secrets.",
     annotations: {
       title: "3-Way Env Schema Drift Gate",
       readOnlyHint: true,
